@@ -1,0 +1,3 @@
+Welcome to the MosquitoTrapFSU wiki!
+
+Several years ago electrical engineering students at Florida State University, Panama City were asked to come up with a mosquito trap design to assist an entomology research group in trapping intact specimens of mosquitoes across Florida in order to track the spread of various species, monitor outbreaks, and track the spread of dangerous pathogens such as West Nile and Zika. The trap is unique in that it uses bottled CO2 as an attractant to capture only mosquitoes, with an active airflow provided by a fan as the entrapment mechanism. This project has undergone several iterations over the years at FSU, but in fall 2018 we are taking things to the next level. 
